@@ -1,8 +1,8 @@
 class Norma < Formula
   desc "One task loop, one verification gate, one skill library for every coding agent"
   homepage "https://github.com/jcarlosrodicio/norma"
-  url "https://github.com/jcarlosrodicio/norma/archive/refs/tags/0.31.1.tar.gz"
-  sha256 "5ce5d565c40e7f1f48d7b12d35a064477a859287eb6fb36ad7e69aa00a86e6e3"
+  url "https://github.com/jcarlosrodicio/norma/archive/refs/tags/0.32.0.tar.gz"
+  sha256 "1aa3576b55f73ba887bfa1874626dde5b72d796ff52ab8c0a8753d51b9eae64a"
   license "MIT"
   head "https://github.com/jcarlosrodicio/norma.git", branch: "master"
 
